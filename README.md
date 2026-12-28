@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./intro.svg" width="600" alt="Ramandeep Kaur (Ari) — Final-year B.Tech CSE (AI), graduating August 2027, building ML and agentic AI projects with a focus on F1 race strategy, open to Data Science and ML internships" />
+<img src="./intro.svg" width="600" alt="Ramandeep Kaur — Final-year B.Tech CSE, graduating August 2027, building ML and agentic AI projects with a focus on F1 race strategy, open to Data Science and ML internships" />
 
 <p>
   <a href="https://www.linkedin.com/in/ramandeep-kaur-9a548132b">LinkedIn</a> · <a href="mailto:raman14102010@gmail.com">Email</a>
