@@ -1,7 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 185" width="600" height="185" role="img" aria-label="Ramandeep Kaur (Ari) introduction card">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 185" width="600" height="185" role="img" aria-label="Ramandeep Kaur introduction card">
   <rect x="1" y="1" width="598" height="183" rx="8" fill="#050706" stroke="#1b4d2e" stroke-width="1.2"/>
-  <text x="24" y="38" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', 'Courier New', monospace" font-size="22" font-weight="700" fill="#39ff14">Ramandeep Kaur (Ari)</text>
-  <text x="24" y="66" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', 'Courier New', monospace" font-size="14" fill="#6ee787">Final-year B.Tech CSE (AI) · Graduating August 2027</text>
+  <text x="24" y="38" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', 'Courier New', monospace" font-size="22" font-weight="700" fill="#39ff14">Ramandeep Kaur</text>
+  <text x="24" y="66" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', 'Courier New', monospace" font-size="14" fill="#6ee787">Final-year B.Tech CSE (AI) · Graduating June 2027</text>
   <line x1="24" y1="82" x2="576" y2="82" stroke="#133822" stroke-width="1"/>
   <text x="24" y="108" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', 'Courier New', monospace" font-size="15" fill="#e6edf3">Building ML and agentic AI projects with a focus on</text>
   <text x="24" y="130" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', 'Courier New', monospace" font-size="15" fill="#e6edf3">F1 race strategy.</text>
