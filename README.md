@@ -1,3 +1,4 @@
+
 <div align="center">
 
 <img src="./intro.svg" width="600" alt="Ramandeep Kaur — Final-year B.Tech CSE, graduating August 2027, building ML and agentic AI projects with a focus on F1 race strategy, open to Data Science and ML internships" />
